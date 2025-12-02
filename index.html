@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>yi.melted – Homemade Soft Cookies</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- DARK MODE TOGGLE -->
+<label class="theme-toggle">
+    <input type="checkbox" id="themeSwitch">
+    <span class="slider"></span>
+</label>
+
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="container nav-inner">
+    <img src="logo.png" class="nav-logo" alt="yi.melted" />
+    <nav class="nav-links">
+      <a href="#about">Tentang</a>
+      <a href="#menu">Varian</a>
+      <a href="#order">Order</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-banner"></div>
+
+  <div class="container hero-inner">
+    <div class="hero-text fade-in">
+      <h1>Lembut, Wangi, dan Meleleh di Setiap Gigitan.</h1>
+      <p>Soft cookies homemade dari bahan premium, freshly baked setiap hari.</p>
+      <div class="hero-btns">
+        <a href="#order" class="btn primary glow">Order Sekarang</a>
+        <a href="#menu" class="btn ghost">Varian Menu</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="section" id="about">
+  <div class="container two-column">
+    <div class="section-text slide-up">
+      <h2>Tentang yi.melted</h2>
+      <p>Brand cookies homemade yang fokus pada rasa comfort, aroma butter yang harum, dan tekstur lembut–chewy.</p>
+      <p>Dibuat fresh setiap batch dengan bahan berkualitas.</p>
+
+      <ul class="bullet-list">
+        <li>100% Homemade</li>
+        <li>Fresh by Order</li>
+        <li>Bahan Premium</li>
+      </ul>
+    </div>
+
+    <div class="section-card zoom-in">
+      <h3>Kenapa Harus yi.melted?</h3>
+      <ul class="bullet-list small">
+        <li>Rasa tidak terlalu manis</li>
+        <li>Tekstur chewy di dalam</li>
+        <li>Packaging aesthetic</li>
+        <li>Cocok untuk gift & hampers</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- MENU / VARIAN -->
+<section class="section section-alt" id="menu">
+  <div class="container">
+    <h2 class="section-title">Varian Soft Cookies</h2>
+
+    <div class="card-grid fade-in">
+      <div class="card">
+        <h3>Classic Choco Chip</h3>
+        <p class="card-price">Rp7.000</p>
+      </div>
+
+      <div class="card">
+        <h3>Red Velvet</h3>
+        <p class="card-price">Rp8.000</p>
+      </div>
+
+      <div class="card">
+        <h3>Matcha Choco</h3>
+        <p class="card-price">Rp8.000</p>
+      </div>
+
+      <div class="card">
+        <h3>Double Choco</h3>
+        <p class="card-price">Rp8.000</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ORDER -->
+<section class="section" id="order">
+  <div class="container two-column order-section">
+    <div class="section-text fade-in">
+      <h2>Order yi.melted</h2>
+      <p>Pilih varian kesukaanmu dan hubungi kami.</p>
+
+      <ol class="step-list">
+        <li>Pilih menu</li>
+        <li>Chat via WhatsApp</li>
+        <li>Tentukan jadwal ambil/kirim</li>
+      </ol>
+    </div>
+
+    <div class="section-card slide-up">
+      <h3>Kontak Kami</h3>
+      <a href="https://wa.me/6288286015466" class="btn primary full glow">WhatsApp</a>
+      <a href="https://www.instagram.com/yi.melted?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" class="btn ghost full">Instagram</a>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <p>© 2025 yi.melted · Homemade with Love</p>
+  </div>
+</footer>
+
+<script>
+  // toggle mode
+  const toggle = document.getElementById("themeSwitch");
+  toggle.addEventListener("change", () => {
+    document.body.classList.toggle("dark");
+  });
+</script>
+
+</body>
+</html>
